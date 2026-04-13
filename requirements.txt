@@ -1,0 +1,5 @@
+tensorflow>=2.16
+tf-slim
+opencv-python
+numpy
+scipy
